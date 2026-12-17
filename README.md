@@ -8,7 +8,7 @@ Hands-on web security labs. Each one puts a vulnerable version and a fixed versi
 | Lab | Vulnerability | Status |
 |---|---|---|
 | [ssrf](ssrf/) | Server-Side Request Forgery: cloud metadata theft, local file reads, redirect and DNS-rebinding bypasses | Done |
-| sqli | SQL injection: raw queries vs parameterised queries vs ORM pitfalls | Planned |
+| [sqli](sqli/) | SQL injection: UNION login bypass, data theft, blind `ORDER BY`, second-order; parameterised queries and ORM pitfalls | Done |
 | jwt | JWT attacks: `alg=none`, key confusion, weak HMAC secrets | Planned |
 
 ## Run
